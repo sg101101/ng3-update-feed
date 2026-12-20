@@ -1,16 +1,16 @@
 {
-  "version": "1.0.2",
-  "build": 65537,
-  "url": "https://aka.doubaocdn.com/s/TUvbixhdIa",
-  "notes": "忍龙3 修复版：全屏与比例、妙控键盘/鼠标、局内设置面板、在线检查更新与远程推送",
+  "version": "1.0.3",
+  "build": 65538,
+  "url": "https://aka.doubaocdn.com/s/zFtyN2CeBU",
+  "notes": "修复局内设置面板；内置全人物/全地图/全剧情 100% 存档（首次启动自动安装并备份旧存档）；完善妙控键盘/鼠标与全屏；支持在线更新及新设备/新证书推送安装",
   "devices": {
     "NG3/all": {
-      "url": "https://aka.doubaocdn.com/s/TUvbixhdIa",
-      "build": 65537
+      "url": "https://aka.doubaocdn.com/s/zFtyN2CeBU",
+      "build": 65538
     },
     "default": {
-      "url": "https://aka.doubaocdn.com/s/TUvbixhdIa",
-      "build": 65537
+      "url": "https://aka.doubaocdn.com/s/zFtyN2CeBU",
+      "build": 65538
     }
   }
 }
