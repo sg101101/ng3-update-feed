@@ -1,15 +1,15 @@
 {
   "version": "1.0.2",
   "build": 65537,
-  "url": "https://aka.doubaocdn.com/s/UquDY4oiEM",
+  "url": "https://aka.doubaocdn.com/s/TUvbixhdIa",
   "notes": "忍龙3 修复版：全屏与比例、妙控键盘/鼠标、局内设置面板、在线检查更新与远程推送",
   "devices": {
     "NG3/all": {
-      "url": "https://aka.doubaocdn.com/s/UquDY4oiEM",
+      "url": "https://aka.doubaocdn.com/s/TUvbixhdIa",
       "build": 65537
     },
     "default": {
-      "url": "https://aka.doubaocdn.com/s/UquDY4oiEM",
+      "url": "https://aka.doubaocdn.com/s/TUvbixhdIa",
       "build": 65537
     }
   }
