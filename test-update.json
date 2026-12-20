@@ -1,0 +1,12 @@
+{
+  "version": "1.0.3-test",
+  "build": 65538,
+  "url": "https://aka.doubaocdn.com/s/TUvbixhdIa",
+  "notes": "远程更新弹窗测试（故意高于当前 65537，实际安装请忽略）",
+  "devices": {
+    "NG3/all": {
+      "url": "https://aka.doubaocdn.com/s/TUvbixhdIa",
+      "build": 65538
+    }
+  }
+}
