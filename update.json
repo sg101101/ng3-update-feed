@@ -1,16 +1,16 @@
 {
-  "version": "1.0.3",
-  "build": 65538,
-  "url": "https://aka.doubaocdn.com/s/zFtyN2CeBU",
-  "notes": "修复局内设置面板；内置全人物/全地图/全剧情 100% 存档（首次启动自动安装并备份旧存档）；完善妙控键盘/鼠标与全屏；支持在线更新及新设备/新证书推送安装",
+  "version": "1.0.4",
+  "build": 65540,
+  "url": "https://aka.doubaocdn.com/s/u2WUZaZXCT",
+  "notes": "修复开屏卡片滑块拖动抖动与卡片居中；组合键与开始按钮整块可触摸；局内顶部齿轮下移避开 iPad 系统按钮；新增局内文字语种、局内字幕文本、局内语音音量、游戏背景音乐四项设置（开屏与局内同步生效）；保留旧 iPhone 开屏排版、全部原有设置、全屏/4:3/放大裁切及全人物/全地图/全剧情 100% 存档；内置 TrollStore 在线更新与开发者证书 itms-services 清单通道。",
   "devices": {
     "NG3/all": {
-      "url": "https://aka.doubaocdn.com/s/zFtyN2CeBU",
-      "build": 65538
+      "url": "https://aka.doubaocdn.com/s/u2WUZaZXCT",
+      "build": 65540
     },
     "default": {
-      "url": "https://aka.doubaocdn.com/s/zFtyN2CeBU",
-      "build": 65538
+      "url": "https://aka.doubaocdn.com/s/u2WUZaZXCT",
+      "build": 65540
     }
   }
 }
